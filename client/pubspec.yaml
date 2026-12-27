@@ -43,7 +43,7 @@ dependencies:
   super_sliver_list: ^0.4.1
 
   meta: any
-  flutter_markdown_plus: ^1.0.12
+  flutter_markdown_plus: ^2.0.0
   markdown: ^7.3.1
   url_launcher: ^6.3.2
   re_editor: ^0.10.0
